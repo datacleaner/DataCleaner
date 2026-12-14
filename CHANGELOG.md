@@ -1,3 +1,9 @@
+## [5.10.2](https://github.com/datacleaner/DataCleaner/compare/DataCleaner-5.10.1...DataCleaner-5.10.2) (2026-12-14)
+
+### Bug Fixes
+
+* include dependency upgrades in released artifacts ([81032d5](https://github.com/datacleaner/DataCleaner/commit/81032d53b56f23ae868711cdf69abb5d1b666c91)), references [#1991](https://github.com/datacleaner/DataCleaner/issues/1991) [#1993](https://github.com/datacleaner/DataCleaner/issues/1993) [#1994](https://github.com/datacleaner/DataCleaner/issues/1994) [#1995](https://github.com/datacleaner/DataCleaner/issues/1995)
+
 ## [5.10.1](https://github.com/datacleaner/DataCleaner/compare/DataCleaner-5.10.0...DataCleaner-5.10.1) (2026-12-13)
 
 ### Bug Fixes
